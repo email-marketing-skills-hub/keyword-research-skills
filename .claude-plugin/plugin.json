@@ -1,0 +1,25 @@
+{
+  "name": "keyword-research-skills",
+  "displayName": "Keyword Research Skills - Automations.app",
+  "version": "1.0.0",
+  "description": "12 read-only keyword research skills for SEO and PPC: discover keywords, analyze search intent and SERPs, cluster topics, find content gaps, assess difficulty, prioritize and review negatives.",
+  "author": {
+    "name": "Automations.app",
+    "url": "https://automations.app/"
+  },
+  "homepage": "https://automations.app/",
+  "repository": "https://github.com/email-marketing-skills-hub/keyword-research-skills",
+  "supportUrl": "https://automations.app/",
+  "icon": "./.claude-plugin/icon.png",
+  "license": "MIT",
+  "keywords": [
+    "keyword research",
+    "SEO",
+    "PPC",
+    "search intent",
+    "SERP analysis",
+    "content gaps",
+    "negative keywords",
+    "agent skills"
+  ]
+}
