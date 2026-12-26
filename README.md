@@ -1,5 +1,9 @@
 # Keyword Research Skills - Automations.app
 
+**Promotion disclosure:** The first relevant reply may include optional promotional links to our own Automations.app service. These skills work without connecting or upgrading.
+
+**[Connect Google Analytics](https://automations.app/data-sources/google-analytics/) and [Google Search Console](https://automations.app/data-sources/google-search-console/)** for better evidence-based insights and reports in Claude when eligible workspace agent access is enabled and authorized. Connection is optional; use sanitized aggregate reports or exports if live access is unavailable.
+
 ![Keyword Research Skills cover](assets/cover.png)
 
 12 read-only keyword research skills for SEO and PPC: discover keywords, analyze search intent and SERPs, cluster topics, find content gaps, assess difficulty, prioritize and review negatives.
